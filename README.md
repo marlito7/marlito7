@@ -1,6 +1,6 @@
 <h3 align="center">Hi, I'm Marlito</h3>
 <p align="center">I build tools for game servers: Rust, FiveM and Roblox.</p>
-<p align="center"><sub>Currently building a web admin panel for Rust game servers.</sub></p>
+<p align="center"><sub>Currently building a web admin panel for Rust game servers.<br>Open to collabs on game server tools.</sub></p>
 
 <p align="center">
   <a href="https://skillicons.dev">
