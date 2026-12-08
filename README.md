@@ -4,8 +4,8 @@
 <p align="center">
   <a href="https://skillicons.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nodejs,lua,cs,cpp,html,css&theme=dark">
-      <img alt="TypeScript, React, Node.js, Lua, C#, C++, HTML, CSS" src="https://skillicons.dev/icons?i=ts,react,nodejs,lua,cs,cpp,html,css&theme=light">
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnodejs%2Clua%2Ccs%2Ccpp%2Chtml%2Ccss&theme=dark">
+      <img alt="TypeScript, React, Node.js, Lua, C#, C++, HTML, CSS" src="https://skillicons.dev/icons?i=ts%2Creact%2Cnodejs%2Clua%2Ccs%2Ccpp%2Chtml%2Ccss&theme=light">
     </picture>
   </a>
 </p>
