@@ -1,16 +1,11 @@
-## Hi there 👋
+<h3 align="center">Hi, I'm Marlito</h3>
+<p align="center">I build tools for game servers: Rust, FiveM and Roblox.</p>
 
-<!--
-**marlito7/marlito7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://skillicons.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nodejs,lua,cs,cpp,html,css&theme=dark">
+      <img alt="TypeScript, React, Node.js, Lua, C#, C++, HTML, CSS" src="https://skillicons.dev/icons?i=ts,react,nodejs,lua,cs,cpp,html,css&theme=light">
+    </picture>
+  </a>
+</p>
