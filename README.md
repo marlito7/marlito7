@@ -34,6 +34,6 @@ Full-stack and systems developer. I design and ship production backends: **Disco
 
 ---
 
-[![Discord Presence](https://lanyard.kyrie25.dev/api/907318111613628458?showDisplayName=true)](https://discord.com/users/907318111613628458)
+[![Discord Presence](https://lanyard.kyrie25.dev/api/907318111613628458?showDisplayName=true&gradient=FFFFFF-FFFFFF&forceGradient=true)](https://discord.com/users/907318111613628458)
 
 [![](https://visitcount.itsvg.in/api?id=marlito7&icon=0&color=0)](https://visitcount.itsvg.in)
