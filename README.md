@@ -35,6 +35,6 @@ Full-stack and systems developer. I design and ship production backends: **Disco
 ---
 
 <a href="https://discord.com/users/907318111613628458"><img src="https://lanyard.kyrie25.dev/api/907318111613628458?showDisplayName=true&gradient=FFFFFF-FFFFFF&forceGradient=true&animatedNameplate=true&animatedDecoration=true&hideActivity=true&imgStyle=square&imgBorderRadius=50%25&hideBadges=true&hideSpotify=true" width="49.7%" /></a>
-<a href="https://spotify-card-virid.vercel.app/api/open?id=907318111613628458"><img src="https://spotify-card-virid.vercel.app/api/spotify?id=907318111613628458&v=2" width="49.7%" /></a>
+<a href="https://spotify-card-virid.vercel.app/api/open?id=907318111613628458"><img src="https://spotify-card-virid.vercel.app/api/spotify?id=907318111613628458&v=3" width="49.7%" /></a>
 
 [![](https://visitcount.itsvg.in/api?id=marlito7&icon=0&color=0)](https://visitcount.itsvg.in)
